@@ -1,0 +1,6 @@
+{
+  "name": "SIAUP - Universidad Politécnica de Chiapas",
+  "description": "Sistema de Información Académica Universitaria Platinum (SIAUP) - Plataforma institucional de gestión académica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
